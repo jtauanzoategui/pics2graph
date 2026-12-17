@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use pics2graph, please cite the article below."
+title: "pics2graph"
+type: software
+authors:
+  - family-names: "Tau Anzoátegui"
+    given-names: "Javier"
+    orcid: "https://orcid.org/0009-0007-9658-5654"
+    affiliation: "LINE, ECyT-UNSAM"
+repository-code: "https://github.com/jtauanzoategui/pics2graph"
+url: "https://jtauanzoategui.github.io/"
+license: MIT
+abstract: "Converts photomicrographs of self-assembled nanowire networks into connection graphs (.graphml)."
+keywords:
+  - nanowire networks
+  - image processing
+  - graph extraction
+  - neuromorphic computing
+  - napari
+preferred-citation:
+  type: article
+  title: "Nanowire networks' interconnection graphs from their photomicrographs"
+  authors:
+    - family-names: "Tau Anzoátegui"
+      given-names: "Javier"
+      orcid: "https://orcid.org/0009-0007-9658-5654"
+    - family-names: "Diaz Schneider"
+      given-names: "J. I."
+    - family-names: "Martínez"
+      given-names: "E. D."
+    - family-names: "Levy"
+      given-names: "P. E."
+    - family-names: "Filevich"
+      given-names: "O."
+    - family-names: "Quinteros"
+      given-names: "C. P."
+  journal: "Anales AFA"
+  volume: 37
+  issue: 3
+  start: 51
+  end: 55
+  year: 2026
+  doi: "10.31527/analesafa.2026.37.3.51-55"

@@ -459,3 +459,15 @@ All plotting functions except the histogram accept either a `SkeletonAnalysis` o
 * The input image to `SkeletonAnalysis` must be binarized (wires in white), preferably as `.tif`.
 * Compatible with scikit-image both before and after 0.26 (change from `min_size`/`area_threshold` to `max_size`).
 * With the example sample, `python main.py --method skeleton` reproduces the thesis' `M4_effective.graphml` (6703 nodes and 13242 edges in the line graph). On the original M4 micrograph (`muestras/M4/M4.tif` in the thesis repository) with the same electrodes, wire tracing gives about 4900 wires and 16900 contacts; most of the difference with earlier versions are false traces over the fields of dust outside the sample, now discarded.
+
+## Citation
+
+If you use pics2graph in your work, please cite:
+
+> J. Tau Anzoátegui, J. I. Diaz Schneider, E. D. Martínez, P. E. Levy, O. Filevich, C. P. Quinteros, "Nanowire networks' interconnection graphs from their photomicrographs", *Anales AFA* **37**(3), 51–55 (2026). [doi:10.31527/analesafa.2026.37.3.51-55](https://doi.org/10.31527/analesafa.2026.37.3.51-55)
+
+GitHub's *Cite this repository* button (from `CITATION.cff`) gives the same reference in APA and BibTeX.
+
+## License
+
+[MIT](LICENSE) © 2026 Javier Tau Anzoátegui
